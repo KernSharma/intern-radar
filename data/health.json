@@ -57,101 +57,20 @@
   "R5|deep-crawl workday:visa.wd5/visa_talent_portal": {
    "opened_at": "2026-11-15T01:16:48+00:00"
   },
-  "R6|workday:greenheckgroup.wd5/external": {
-   "opened_at": "2026-11-30T18:37:05+00:00"
-  },
   "R6|workday:manulife.wd3/mfcjh_adminjobs": {
    "opened_at": "2026-11-30T15:37:04+00:00"
+  },
+  "R6|workday:sallie-mae.wd5/careers": {
+   "opened_at": "2026-11-30T19:07:05+00:00"
   },
   "R6|workday:tcenergy.wd3/career_site_tc": {
    "opened_at": "2026-11-30T17:07:03+00:00"
   }
  },
  "last_health_ntfy_at": "2026-11-30T14:07:05+00:00",
- "last_run_at": "2026-11-30T18:37:05+00:00",
+ "last_run_at": "2026-11-30T19:07:05+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-19T01:07:05+00:00",
-   "boards_polled": 789,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 155,
-     "matches": 351,
-     "newest": "2026-11-19",
-     "ok": 154,
-     "postings": 10391,
-     "seconds": 31.71
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 267,
-     "matches": 1003,
-     "newest": "2026-11-18",
-     "ok": 267,
-     "postings": 29460,
-     "seconds": 24.02
-    },
-    "lever": {
-     "errors": 2,
-     "jobs": 47,
-     "matches": 192,
-     "newest": "2026-11-18",
-     "ok": 45,
-     "postings": 2553,
-     "seconds": 141.2
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1249,
-     "newest": "2026-11-18",
-     "ok": 1,
-     "postings": 5126,
-     "seconds": 2.08
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 202,
-     "newest": "2026-11-19",
-     "ok": 25,
-     "postings": 2343,
-     "seconds": 18.09
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 780,
-     "newest": "2026-11-19",
-     "ok": 1,
-     "postings": 862,
-     "seconds": 0.19
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2285,
-     "newest": "2026-11-19",
-     "ok": 1,
-     "postings": 2450,
-     "seconds": 0.46
-    },
-    "workday": {
-     "errors": 95,
-     "jobs": 295,
-     "matches": 1304,
-     "newest": "2026-11-19",
-     "ok": 200,
-     "postings": 7215,
-     "seconds": 1805.58
-    }
-   },
-   "runner": "mac",
-   "seconds": 361.3
-  },
   {
    "at": "2026-11-19T01:37:04+00:00",
    "boards_polled": 777,
@@ -32470,6 +32389,87 @@
    },
    "runner": "mac",
    "seconds": 240.6
+  },
+  {
+   "at": "2026-11-30T19:07:05+00:00",
+   "boards_polled": 846,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 162,
+     "matches": 344,
+     "newest": "2026-11-30",
+     "ok": 161,
+     "postings": 10376,
+     "seconds": 27.9
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 284,
+     "matches": 1012,
+     "newest": "2026-11-30",
+     "ok": 284,
+     "postings": 30514,
+     "seconds": 92.43
+    },
+    "lever": {
+     "errors": 3,
+     "jobs": 52,
+     "matches": 201,
+     "newest": "2026-11-30",
+     "ok": 49,
+     "postings": 3461,
+     "seconds": 133.15
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1271,
+     "newest": "2026-11-30",
+     "ok": 1,
+     "postings": 5208,
+     "seconds": 0.62
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 25,
+     "matches": 196,
+     "newest": "2026-11-30",
+     "ok": 25,
+     "postings": 2324,
+     "seconds": 12.95
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 777,
+     "newest": "2026-11-29",
+     "ok": 1,
+     "postings": 832,
+     "seconds": 0.17
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2304,
+     "newest": "2026-11-30",
+     "ok": 1,
+     "postings": 2458,
+     "seconds": 0.38
+    },
+    "workday": {
+     "errors": 41,
+     "jobs": 323,
+     "matches": 1649,
+     "newest": "2026-11-30",
+     "ok": 282,
+     "postings": 18087,
+     "seconds": 1654.46
+    }
+   },
+   "runner": "mac",
+   "seconds": 338.6
   }
  ],
  "version": 1,
