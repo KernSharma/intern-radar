@@ -676,7 +676,7 @@
   "ashby:elevenlabs": {
    "ats": "ashby",
    "board": "elevenlabs",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -708,7 +708,7 @@
   "ashby:etched": {
    "ats": "ashby",
    "board": "etched",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -2182,7 +2182,7 @@
   "ashby:serval": {
    "ats": "ashby",
    "board": "serval",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -2582,7 +2582,7 @@
   "ashby:whatnot": {
    "ats": "ashby",
    "board": "whatnot",
-   "consecutive_errors": 10,
+   "consecutive_errors": 11,
    "deep": false,
    "deep_since": null,
    "disabled": true,
@@ -8882,7 +8882,7 @@
   "lever:bestegg": {
    "ats": "lever",
    "board": "bestegg",
-   "consecutive_errors": 10,
+   "consecutive_errors": 11,
    "deep": false,
    "deep_since": null,
    "disabled": true,
@@ -8899,7 +8899,7 @@
   "lever:bhvr": {
    "ats": "lever",
    "board": "bhvr",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -8915,11 +8915,11 @@
   "lever:cesiumastro": {
    "ats": "lever",
    "board": "cesiumastro",
-   "consecutive_errors": 9,
+   "consecutive_errors": 10,
    "deep": false,
    "deep_since": null,
-   "disabled": false,
-   "disabled_at": null,
+   "disabled": true,
+   "disabled_at": "2026-11-30T19:39:30+00:00",
    "discovered_via": "speedyapply",
    "first_seen": "2026-10-02T05:21:11+00:00",
    "last_deep_crawl": null,
@@ -9444,7 +9444,7 @@
   "lever:simberobotics": {
    "ats": "lever",
    "board": "simberobotics",
-   "consecutive_errors": 4,
+   "consecutive_errors": 5,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9477,7 +9477,7 @@
   "lever:standtogether": {
    "ats": "lever",
    "board": "standtogether",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9493,7 +9493,7 @@
   "lever:stradaeducation": {
    "ats": "lever",
    "board": "stradaeducation",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9509,7 +9509,7 @@
   "lever:syntax": {
    "ats": "lever",
    "board": "syntax",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9525,7 +9525,7 @@
   "lever:thea.energy": {
    "ats": "lever",
    "board": "thea.energy",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9541,7 +9541,7 @@
   "lever:tri": {
    "ats": "lever",
    "board": "tri",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9557,7 +9557,7 @@
   "lever:veeva": {
    "ats": "lever",
    "board": "veeva",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9573,7 +9573,7 @@
   "lever:viget": {
    "ats": "lever",
    "board": "viget",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9589,7 +9589,7 @@
   "lever:waabi": {
    "ats": "lever",
    "board": "waabi",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9605,7 +9605,7 @@
   "lever:wisdomtree": {
    "ats": "lever",
    "board": "wisdomtree",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9621,7 +9621,7 @@
   "lever:xcimer": {
    "ats": "lever",
    "board": "xcimer",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -9637,7 +9637,7 @@
   "lever:zoox": {
    "ats": "lever",
    "board": "zoox",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -10549,7 +10549,7 @@
   "smartrecruiters:abbvie": {
    "ats": "smartrecruiters",
    "board": "AbbVie",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -10565,7 +10565,7 @@
   "smartrecruiters:aecom2": {
    "ats": "smartrecruiters",
    "board": "AECOM2",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -10581,7 +10581,7 @@
   "smartrecruiters:boschgroup": {
    "ats": "smartrecruiters",
    "board": "BoschGroup",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11032,7 +11032,7 @@
   "workday:abb.wd3/external_career_page": {
    "ats": "workday",
    "board": "abb.wd3/external_career_page",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11117,7 +11117,7 @@
   "workday:advanceauto.wd5/advanceexternalcareers": {
    "ats": "workday",
    "board": "advanceauto.wd5/advanceexternalcareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11302,7 +11302,7 @@
   "workday:alcon.wd5/careers_alcon": {
    "ats": "workday",
    "board": "alcon.wd5/careers_alcon",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11353,7 +11353,7 @@
   "workday:alliance.wd3/nissanjobs": {
    "ats": "workday",
    "board": "alliance.wd3/nissanjobs",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11470,7 +11470,7 @@
   "workday:ameren.wd1/external": {
    "ats": "workday",
    "board": "ameren.wd1/External",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11555,7 +11555,7 @@
   "workday:amfam.wd1/careers": {
    "ats": "workday",
    "board": "amfam.wd1/Careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11572,7 +11572,7 @@
   "workday:amgen.wd1/careers": {
    "ats": "workday",
    "board": "amgen.wd1/careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11589,7 +11589,7 @@
   "workday:analogdevices.wd1/external": {
    "ats": "workday",
    "board": "analogdevices.wd1/external",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11640,7 +11640,7 @@
   "workday:applebank.wd5/applebankcareers": {
    "ats": "workday",
    "board": "applebank.wd5/applebankcareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11707,7 +11707,7 @@
   "workday:arrowstreetcapital.wd5/campus_careers": {
    "ats": "workday",
    "board": "arrowstreetcapital.wd5/Campus_Careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11724,7 +11724,7 @@
   "workday:asml.wd3/asmlext1": {
    "ats": "workday",
    "board": "asml.wd3/asmlext1",
-   "consecutive_errors": 5,
+   "consecutive_errors": 6,
    "deep": true,
    "deep_since": "2026-10-23T19:37:04+00:00",
    "disabled": false,
@@ -11741,7 +11741,7 @@
   "workday:aspentech.wd5/aspentech": {
    "ats": "workday",
    "board": "aspentech.wd5/aspentech",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11809,7 +11809,7 @@
   "workday:astrazeneca.wd3/alexion": {
    "ats": "workday",
    "board": "astrazeneca.wd3/alexion",
-   "consecutive_errors": 3,
+   "consecutive_errors": 4,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11826,7 +11826,7 @@
   "workday:astrazeneca.wd3/careers": {
    "ats": "workday",
    "board": "astrazeneca.wd3/Careers",
-   "consecutive_errors": 5,
+   "consecutive_errors": 6,
    "deep": true,
    "deep_since": "2026-11-06T01:07:04+00:00",
    "disabled": false,
@@ -11945,7 +11945,7 @@
   "workday:avav.wd1/avav": {
    "ats": "workday",
    "board": "avav.wd1/avav",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -11962,7 +11962,7 @@
   "workday:aveva.wd3/aveva_careers": {
    "ats": "workday",
    "board": "aveva.wd3/AVEVA_careers",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12064,7 +12064,7 @@
   "workday:bah.wd1/bah_jobs": {
    "ats": "workday",
    "board": "bah.wd1/bah_jobs",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12131,7 +12131,7 @@
   "workday:barclays.wd3/external_career_site_barclays": {
    "ats": "workday",
    "board": "barclays.wd3/External_Career_Site_Barclays",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -12317,7 +12317,7 @@
   "workday:bmo.wd3/privileged": {
    "ats": "workday",
    "board": "bmo.wd3/Privileged",
-   "consecutive_errors": 7,
+   "consecutive_errors": 8,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12453,7 +12453,7 @@
   "workday:brevanhoward.wd3/bh_externalcareers": {
    "ats": "workday",
    "board": "brevanhoward.wd3/bh_externalcareers",
-   "consecutive_errors": 3,
+   "consecutive_errors": 4,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12572,7 +12572,7 @@
   "workday:cadence.wd1/external_careers": {
    "ats": "workday",
    "board": "cadence.wd1/external_careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12673,7 +12673,7 @@
   "workday:capitalone.wd12/capital_one": {
    "ats": "workday",
    "board": "capitalone.wd12/Capital_One",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12740,7 +12740,7 @@
   "workday:carrier.wd5/jobs": {
    "ats": "workday",
    "board": "carrier.wd5/jobs",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12757,7 +12757,7 @@
   "workday:cartech.wd5/ctcexternal": {
    "ats": "workday",
    "board": "cartech.wd5/CTCExternal",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12790,7 +12790,7 @@
   "workday:cboe.wd1/external_career_cboe": {
    "ats": "workday",
    "board": "cboe.wd1/external_career_cboe",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -12858,7 +12858,7 @@
   "workday:ceritypartners.wd12/ceritypartnerscareers": {
    "ats": "workday",
    "board": "ceritypartners.wd12/ceritypartnerscareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13010,7 +13010,7 @@
   "workday:cigna.wd5/cignacareers": {
    "ats": "workday",
    "board": "cigna.wd5/cignacareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13027,7 +13027,7 @@
   "workday:cisco.wd5/cisco_careers": {
    "ats": "workday",
    "board": "cisco.wd5/cisco_careers",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": true,
    "deep_since": "2026-10-13T20:07:05+00:00",
    "disabled": false,
@@ -13078,7 +13078,7 @@
   "workday:clearwateranalytics.wd1/clearwater_analytics_careers": {
    "ats": "workday",
    "board": "clearwateranalytics.wd1/clearwater_analytics_careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T06:08:32+00:00",
    "disabled": false,
@@ -13145,7 +13145,7 @@
   "workday:cna.wd1/cna_careers": {
    "ats": "workday",
    "board": "cna.wd1/cna_careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13196,7 +13196,7 @@
   "workday:colliers.wd3/colliers-external-career-site": {
    "ats": "workday",
    "board": "colliers.wd3/Colliers-External-Career-Site",
-   "consecutive_errors": 5,
+   "consecutive_errors": 6,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13247,7 +13247,7 @@
   "workday:compassion.wd5/compassioncareers": {
    "ats": "workday",
    "board": "compassion.wd5/compassioncareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13431,7 +13431,7 @@
   "workday:cvshealth.wd1/cvs_health_careers": {
    "ats": "workday",
    "board": "cvshealth.wd1/CVS_Health_Careers",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": true,
    "deep_since": "2026-10-23T00:07:04+00:00",
    "disabled": false,
@@ -13448,7 +13448,7 @@
   "workday:danaher.wd1/danaherjobs": {
    "ats": "workday",
    "board": "danaher.wd1/danaherjobs",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13839,7 +13839,7 @@
   "workday:elkay.wd1/elkay_external": {
    "ats": "workday",
    "board": "elkay.wd1/elkay_external",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13906,7 +13906,7 @@
   "workday:entegris.wd1/entegriscareers": {
    "ats": "workday",
    "board": "entegris.wd1/entegriscareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -13974,7 +13974,7 @@
   "workday:eversource.wd1/externalsite": {
    "ats": "workday",
    "board": "eversource.wd1/ExternalSite",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14008,7 +14008,7 @@
   "workday:ffive.wd5/f5jobs": {
    "ats": "workday",
    "board": "ffive.wd5/f5jobs",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14042,7 +14042,7 @@
   "workday:fhlbc.wd1/search": {
    "ats": "workday",
    "board": "fhlbc.wd1/search",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14059,7 +14059,7 @@
   "workday:fhlbi.wd1/fhlbi_careers": {
    "ats": "workday",
    "board": "fhlbi.wd1/FHLBI_Careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14110,7 +14110,7 @@
   "workday:firstnational.wd12/fnbocareers": {
    "ats": "workday",
    "board": "firstnational.wd12/fnbocareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14228,7 +14228,7 @@
   "workday:fortrea.wd1/fortrea": {
    "ats": "workday",
    "board": "fortrea.wd1/Fortrea",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14245,7 +14245,7 @@
   "workday:freddiemac.wd5/external": {
    "ats": "workday",
    "board": "freddiemac.wd5/External",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -14364,7 +14364,7 @@
   "workday:gehc.wd5/gehc_externalsite": {
    "ats": "workday",
    "board": "gehc.wd5/GEHC_ExternalSite",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -14381,7 +14381,7 @@
   "workday:generac.wd5/external": {
    "ats": "workday",
    "board": "generac.wd5/external",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14398,7 +14398,7 @@
   "workday:generalmotors.wd5/careers_gm": {
    "ats": "workday",
    "board": "generalmotors.wd5/Careers_GM",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14432,7 +14432,7 @@
   "workday:genpt.wd1/careers": {
    "ats": "workday",
    "board": "genpt.wd1/careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14449,7 +14449,7 @@
   "workday:gevernova.wd5/only_confidential_executive_recruiting": {
    "ats": "workday",
    "board": "gevernova.wd5/only_confidential_executive_recruiting",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -14466,7 +14466,7 @@
   "workday:gevernova.wd5/vernova_externalsite": {
    "ats": "workday",
    "board": "gevernova.wd5/vernova_externalsite",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -14483,7 +14483,7 @@
   "workday:gfs.wd5/usjobs-gen-gfs": {
    "ats": "workday",
    "board": "gfs.wd5/usjobs-gen-gfs",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14517,7 +14517,7 @@
   "workday:globalfoundries.wd1/external": {
    "ats": "workday",
    "board": "globalfoundries.wd1/External",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14534,7 +14534,7 @@
   "workday:globalhr.wd5/private_posting_no_tmp": {
    "ats": "workday",
    "board": "globalhr.wd5/Private_Posting_No_TMP",
-   "consecutive_errors": 5,
+   "consecutive_errors": 6,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -14551,7 +14551,7 @@
   "workday:globalhr.wd5/rec_rtx_ext_gateway": {
    "ats": "workday",
    "board": "globalhr.wd5/rec_rtx_ext_gateway",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -14618,7 +14618,7 @@
   "workday:greenheckgroup.wd5/external": {
    "ats": "workday",
    "board": "greenheckgroup.wd5/external",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14652,7 +14652,7 @@
   "workday:guidestone.wd1/guidestone": {
    "ats": "workday",
    "board": "guidestone.wd1/guidestone",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14686,7 +14686,7 @@
   "workday:hcmportal.wd5/search": {
    "ats": "workday",
    "board": "hcmportal.wd5/Search",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14703,7 +14703,7 @@
   "workday:hcsc.wd1/hcsc_external": {
    "ats": "workday",
    "board": "hcsc.wd1/hcsc_external",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-22T17:36:06+00:00",
    "disabled": false,
@@ -14720,7 +14720,7 @@
   "workday:highmarkhealth.wd1/highmark": {
    "ats": "workday",
    "board": "highmarkhealth.wd1/highmark",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14737,7 +14737,7 @@
   "workday:hilbgroup.wd5/hg-careers": {
    "ats": "workday",
    "board": "hilbgroup.wd5/HG-Careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14754,7 +14754,7 @@
   "workday:hitachi.wd1/hitachi": {
    "ats": "workday",
    "board": "hitachi.wd1/hitachi",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14855,7 +14855,7 @@
   "workday:hp.wd5/externalcareersite": {
    "ats": "workday",
    "board": "hp.wd5/externalcareersite",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -14906,7 +14906,7 @@
   "workday:hpe.wd5/jobsathpe": {
    "ats": "workday",
    "board": "hpe.wd5/jobsathpe",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15023,7 +15023,7 @@
   "workday:iatinsurancegroup.wd1/iat": {
    "ats": "workday",
    "board": "iatinsurancegroup.wd1/iat",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15057,7 +15057,7 @@
   "workday:icf.wd5/icfexternal_career_site": {
    "ats": "workday",
    "board": "icf.wd5/icfexternal_career_site",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15125,7 +15125,7 @@
   "workday:ingredion.wd1/ingredioncareers": {
    "ats": "workday",
    "board": "ingredion.wd1/IngredionCareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15175,7 +15175,7 @@
   "workday:inspirebrands.wd5/inspirecareers": {
    "ats": "workday",
    "board": "inspirebrands.wd5/InspireCareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15191,7 +15191,7 @@
   "workday:insulet.wd5/insuletcareers": {
    "ats": "workday",
    "board": "insulet.wd5/insuletcareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15225,7 +15225,7 @@
   "workday:invesco.wd1/ivz": {
    "ats": "workday",
    "board": "invesco.wd1/IVZ",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -15242,7 +15242,7 @@
   "workday:invesco.wd1/ivzearlycareers": {
    "ats": "workday",
    "board": "invesco.wd1/IVZearlycareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15259,7 +15259,7 @@
   "workday:irhythmtech.wd5/irhythm": {
    "ats": "workday",
    "board": "irhythmtech.wd5/irhythm",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15276,7 +15276,7 @@
   "workday:itron.wd5/early_careers": {
    "ats": "workday",
    "board": "itron.wd5/Early_Careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15293,7 +15293,7 @@
   "workday:itron.wd5/itron": {
    "ats": "workday",
    "board": "itron.wd5/Itron",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15310,7 +15310,7 @@
   "workday:itw.wd5/external": {
    "ats": "workday",
    "board": "itw.wd5/external",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-11-13T01:01:17+00:00",
    "disabled": false,
@@ -15327,7 +15327,7 @@
   "workday:jabil.wd5/jabil_careers": {
    "ats": "workday",
    "board": "jabil.wd5/Jabil_Careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15361,7 +15361,7 @@
   "workday:jci.wd5/jci": {
    "ats": "workday",
    "board": "jci.wd5/jci",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-04T18:46:26+00:00",
    "disabled": false,
@@ -15378,7 +15378,7 @@
   "workday:jj.wd5/jj": {
    "ats": "workday",
    "board": "jj.wd5/JJ",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -15446,7 +15446,7 @@
   "workday:kbr.wd5/kbr_careers": {
    "ats": "workday",
    "board": "kbr.wd5/kbr_careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15497,7 +15497,7 @@
   "workday:kiongroup.wd3/kion_scs": {
    "ats": "workday",
    "board": "kiongroup.wd3/kion_scs",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15514,7 +15514,7 @@
   "workday:kiongroup.wd3/kiongroup": {
    "ats": "workday",
    "board": "kiongroup.wd3/kiongroup",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15531,7 +15531,7 @@
   "workday:kla.wd1/search": {
    "ats": "workday",
    "board": "kla.wd1/search",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15548,7 +15548,7 @@
   "workday:kla.wd1/ur": {
    "ats": "workday",
    "board": "kla.wd1/ur",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-28T12:07:04+00:00",
    "disabled": false,
@@ -15633,7 +15633,7 @@
   "workday:lennar.wd1/early_careers": {
    "ats": "workday",
    "board": "lennar.wd1/early_careers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15649,7 +15649,7 @@
   "workday:leonardocompany.wd3/leonardocareersite": {
    "ats": "workday",
    "board": "leonardocompany.wd3/LeonardoCareerSite",
-   "consecutive_errors": 2,
+   "consecutive_errors": 3,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15751,7 +15751,7 @@
   "workday:lnw.wd5/lightwonderexternalcareers": {
    "ats": "workday",
    "board": "lnw.wd5/LightWonderExternalCareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15768,7 +15768,7 @@
   "workday:lowes.wd5/lws_external_cs": {
    "ats": "workday",
    "board": "lowes.wd5/LWS_External_CS",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": true,
    "deep_since": "2026-10-02T05:21:11+00:00",
    "disabled": false,
@@ -15819,7 +15819,7 @@
   "workday:lseg.wd3/graduate_careers": {
    "ats": "workday",
    "board": "lseg.wd3/Graduate_Careers",
-   "consecutive_errors": 6,
+   "consecutive_errors": 7,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -15870,7 +15870,7 @@
   "workday:lumentum.wd5/lite": {
    "ats": "workday",
    "board": "lumentum.wd5/LITE",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -17948,7 +17948,7 @@
   "workday:salesforce.wd12/external_career_site": {
    "ats": "workday",
    "board": "salesforce.wd12/External_Career_Site",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
@@ -18638,7 +18638,7 @@
   "workday:target.wd5/targetcareers": {
    "ats": "workday",
    "board": "target.wd5/targetcareers",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "deep": false,
    "deep_since": null,
    "disabled": false,
