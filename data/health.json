@@ -57,6 +57,18 @@
   "R5|deep-crawl workday:visa.wd5/visa_talent_portal": {
    "opened_at": "2026-11-15T01:16:48+00:00"
   },
+  "R6|workday:asml.wd3/asmlext1": {
+   "opened_at": "2026-12-01T04:11:30+00:00"
+  },
+  "R6|workday:astrazeneca.wd3/careers": {
+   "opened_at": "2026-12-01T04:11:30+00:00"
+  },
+  "R6|workday:colliers.wd3/colliers-external-career-site": {
+   "opened_at": "2026-12-01T04:11:30+00:00"
+  },
+  "R6|workday:globalhr.wd5/private_posting_no_tmp": {
+   "opened_at": "2026-12-01T04:11:30+00:00"
+  },
   "R6|workday:lseg.wd3/graduate_careers": {
    "opened_at": "2026-12-01T04:11:30+00:00"
   },
@@ -71,87 +83,6 @@
  "last_run_at": "2026-12-01T04:11:30+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-19T04:07:05+00:00",
-   "boards_polled": 781,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 0,
-     "jobs": 154,
-     "matches": 352,
-     "newest": "2026-11-19",
-     "ok": 154,
-     "postings": 10386,
-     "seconds": 119.52
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 267,
-     "matches": 1003,
-     "newest": "2026-11-18",
-     "ok": 267,
-     "postings": 29466,
-     "seconds": 56.42
-    },
-    "lever": {
-     "errors": 1,
-     "jobs": 46,
-     "matches": 192,
-     "newest": "2026-11-19",
-     "ok": 45,
-     "postings": 2555,
-     "seconds": 193.14
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1247,
-     "newest": "2026-11-19",
-     "ok": 1,
-     "postings": 5104,
-     "seconds": 46.32
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 202,
-     "newest": "2026-11-19",
-     "ok": 25,
-     "postings": 2342,
-     "seconds": 20.7
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 780,
-     "newest": "2026-11-19",
-     "ok": 1,
-     "postings": 862,
-     "seconds": 0.37
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2282,
-     "newest": "2026-11-19",
-     "ok": 1,
-     "postings": 2447,
-     "seconds": 9.62
-    },
-    "workday": {
-     "errors": 48,
-     "jobs": 289,
-     "matches": 1623,
-     "newest": "2026-11-19",
-     "ok": 241,
-     "postings": 9524,
-     "seconds": 1245.2
-    }
-   },
-   "runner": "mac",
-   "seconds": 322.5
-  },
   {
    "at": "2026-11-19T04:37:00+00:00",
    "boards_polled": 772,
@@ -32389,6 +32320,87 @@
    },
    "runner": "mac",
    "seconds": 447.4
+  },
+  {
+   "at": "2026-12-01T04:11:30+00:00",
+   "boards_polled": 857,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 163,
+     "matches": 342,
+     "newest": "2026-12-01",
+     "ok": 162,
+     "postings": 10364,
+     "seconds": 37.18
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 287,
+     "matches": 1002,
+     "newest": "2026-11-30",
+     "ok": 286,
+     "postings": 30574,
+     "seconds": 81.39
+    },
+    "lever": {
+     "errors": 3,
+     "jobs": 52,
+     "matches": 198,
+     "newest": "2026-11-30",
+     "ok": 49,
+     "postings": 3471,
+     "seconds": 136.65
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1296,
+     "newest": "2026-12-01",
+     "ok": 1,
+     "postings": 5246,
+     "seconds": 1.79
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 25,
+     "matches": 193,
+     "newest": "2026-12-01",
+     "ok": 25,
+     "postings": 2319,
+     "seconds": 12.17
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 762,
+     "newest": "2026-11-30",
+     "ok": 1,
+     "postings": 817,
+     "seconds": 0.31
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2307,
+     "newest": "2026-12-01",
+     "ok": 1,
+     "postings": 2462,
+     "seconds": 0.65
+    },
+    "workday": {
+     "errors": 44,
+     "jobs": 330,
+     "matches": 1572,
+     "newest": "2026-12-01",
+     "ok": 286,
+     "postings": 12454,
+     "seconds": 1070.99
+    }
+   },
+   "runner": "mac",
+   "seconds": 243.5
   },
   {
    "at": "2026-12-01T04:11:30+00:00",
