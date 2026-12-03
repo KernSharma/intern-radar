@@ -105,9 +105,6 @@
   "R6|workday:gfs.wd5/usjobs-gen-gfs": {
    "opened_at": "2026-12-03T13:37:04+00:00"
   },
-  "R6|workday:globalhr.wd5/private_posting_no_tmp": {
-   "opened_at": "2026-12-03T19:37:05+00:00"
-  },
   "R6|workday:invesco.wd1/ivz": {
    "opened_at": "2026-12-02T12:07:04+00:00"
   },
@@ -126,104 +123,29 @@
   "R6|workday:roche.wd3/roche-ext": {
    "opened_at": "2026-12-03T11:07:03+00:00"
   },
+  "R6|workday:roche.wd3/rog-a2o-gene": {
+   "opened_at": "2026-12-03T21:37:05+00:00"
+  },
   "R6|workday:sbdinc.wd1/stanley_black_decker_career_site": {
    "opened_at": "2026-12-03T12:37:05+00:00"
+  },
+  "R6|workday:sec.wd3/samsung_careers": {
+   "opened_at": "2026-12-03T21:37:05+00:00"
   },
   "R6|workday:southstatebank.wd5/external": {
    "opened_at": "2026-12-02T12:37:04+00:00"
   },
-  "R6|workday:sunlife.wd3/experienced": {
-   "opened_at": "2026-12-03T19:37:05+00:00"
+  "R6|workday:sunlife.wd3/experienced-jobs": {
+   "opened_at": "2026-12-03T21:37:05+00:00"
   },
   "R6|workday:usaa.wd1/usaajobswd": {
    "opened_at": "2026-12-03T13:37:04+00:00"
   }
  },
  "last_health_ntfy_at": "2026-12-03T17:37:05+00:00",
- "last_run_at": "2026-12-03T19:37:05+00:00",
+ "last_run_at": "2026-12-03T21:37:05+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-22T04:37:02+00:00",
-   "boards_polled": 798,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 157,
-     "matches": 345,
-     "newest": "2026-11-22",
-     "ok": 156,
-     "postings": 10831,
-     "seconds": 34.05
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 275,
-     "matches": 1022,
-     "newest": "2026-11-21",
-     "ok": 275,
-     "postings": 30276,
-     "seconds": 31.46
-    },
-    "lever": {
-     "errors": 1,
-     "jobs": 48,
-     "matches": 199,
-     "newest": "2026-11-21",
-     "ok": 47,
-     "postings": 2644,
-     "seconds": 61.28
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1225,
-     "newest": "2026-11-22",
-     "ok": 1,
-     "postings": 5135,
-     "seconds": 1.78
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 201,
-     "newest": "2026-11-21",
-     "ok": 25,
-     "postings": 2318,
-     "seconds": 18.3
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 766,
-     "newest": "2026-11-21",
-     "ok": 1,
-     "postings": 849,
-     "seconds": 0.18
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2342,
-     "newest": "2026-11-21",
-     "ok": 1,
-     "postings": 2506,
-     "seconds": 0.64
-    },
-    "workday": {
-     "errors": 29,
-     "jobs": 293,
-     "matches": 1647,
-     "newest": "2026-11-22",
-     "ok": 264,
-     "postings": 10951,
-     "seconds": 687.18
-    }
-   },
-   "runner": "mac",
-   "seconds": 155.7
-  },
   {
    "at": "2026-11-22T05:07:04+00:00",
    "boards_polled": 799,
@@ -32542,6 +32464,87 @@
    },
    "runner": "mac",
    "seconds": 243.6
+  },
+  {
+   "at": "2026-12-03T21:37:05+00:00",
+   "boards_polled": 873,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 167,
+     "matches": 341,
+     "newest": "2026-12-03",
+     "ok": 166,
+     "postings": 10573,
+     "seconds": 27.48
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 291,
+     "matches": 1038,
+     "newest": "2026-12-03",
+     "ok": 291,
+     "postings": 31227,
+     "seconds": 38.27
+    },
+    "lever": {
+     "errors": 3,
+     "jobs": 52,
+     "matches": 194,
+     "newest": "2026-12-03",
+     "ok": 49,
+     "postings": 3532,
+     "seconds": 121.03
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1272,
+     "newest": "2026-12-03",
+     "ok": 1,
+     "postings": 5092,
+     "seconds": 0.95
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 29,
+     "matches": 179,
+     "newest": "2026-12-03",
+     "ok": 29,
+     "postings": 2212,
+     "seconds": 12.57
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 747,
+     "newest": "2026-12-03",
+     "ok": 1,
+     "postings": 793,
+     "seconds": 0.16
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2410,
+     "newest": "2026-12-03",
+     "ok": 1,
+     "postings": 2568,
+     "seconds": 0.36
+    },
+    "workday": {
+     "errors": 86,
+     "jobs": 334,
+     "matches": 1332,
+     "newest": "2026-12-03",
+     "ok": 248,
+     "postings": 9069,
+     "seconds": 1717.25
+    }
+   },
+   "runner": "mac",
+   "seconds": 305.2
   }
  ],
  "version": 1,
