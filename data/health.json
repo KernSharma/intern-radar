@@ -78,6 +78,9 @@
   "R5|deep-crawl workday:visa.wd5/visa_talent_portal": {
    "opened_at": "2026-11-15T01:16:48+00:00"
   },
+  "R6|workday:barclays.wd3/external_career_site_barclays": {
+   "opened_at": "2026-12-06T23:07:04+00:00"
+  },
   "R6|workday:greenheckgroup.wd5/external": {
    "opened_at": "2026-12-06T21:07:05+00:00"
   },
@@ -86,96 +89,12 @@
   },
   "R6|workday:mckesson.wd3/external_careers": {
    "opened_at": "2026-12-05T13:14:15+00:00"
-  },
-  "R6|workday:sallie-mae.wd5/careers": {
-   "opened_at": "2026-12-06T22:37:04+00:00"
   }
  },
  "last_health_ntfy_at": "2026-12-06T19:07:02+00:00",
- "last_run_at": "2026-12-06T22:37:04+00:00",
+ "last_run_at": "2026-12-06T23:07:04+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-23T05:37:05+00:00",
-   "boards_polled": 802,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 157,
-     "matches": 345,
-     "newest": "2026-11-23",
-     "ok": 156,
-     "postings": 10825,
-     "seconds": 28.9
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 275,
-     "matches": 1020,
-     "newest": "2026-11-23",
-     "ok": 275,
-     "postings": 30282,
-     "seconds": 36.8
-    },
-    "lever": {
-     "errors": 2,
-     "jobs": 49,
-     "matches": 199,
-     "newest": "2026-11-22",
-     "ok": 47,
-     "postings": 2640,
-     "seconds": 27.35
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1223,
-     "newest": "2026-11-23",
-     "ok": 1,
-     "postings": 5142,
-     "seconds": 0.92
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 200,
-     "newest": "2026-11-22",
-     "ok": 25,
-     "postings": 2315,
-     "seconds": 20.24
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 749,
-     "newest": "2026-11-23",
-     "ok": 1,
-     "postings": 832,
-     "seconds": 0.26
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2338,
-     "newest": "2026-11-23",
-     "ok": 1,
-     "postings": 2502,
-     "seconds": 0.41
-    },
-    "workday": {
-     "errors": 3,
-     "jobs": 296,
-     "matches": 1804,
-     "newest": "2026-11-23",
-     "ok": 293,
-     "postings": 12270,
-     "seconds": 513.54
-    }
-   },
-   "runner": "mac",
-   "seconds": 119.7
-  },
   {
    "at": "2026-11-23T06:07:00+00:00",
    "boards_polled": 802,
@@ -32494,6 +32413,87 @@
    },
    "runner": "mac",
    "seconds": 418.0
+  },
+  {
+   "at": "2026-12-06T23:07:04+00:00",
+   "boards_polled": 890,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 168,
+     "matches": 347,
+     "newest": "2026-12-06",
+     "ok": 167,
+     "postings": 10550,
+     "seconds": 101.25
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 293,
+     "matches": 1040,
+     "newest": "2026-12-06",
+     "ok": 293,
+     "postings": 31457,
+     "seconds": 65.26
+    },
+    "lever": {
+     "errors": 2,
+     "jobs": 54,
+     "matches": 197,
+     "newest": "2026-12-05",
+     "ok": 52,
+     "postings": 3590,
+     "seconds": 195.82
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1259,
+     "newest": "2026-12-06",
+     "ok": 1,
+     "postings": 5129,
+     "seconds": 12.69
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 27,
+     "matches": 162,
+     "newest": "2026-12-06",
+     "ok": 27,
+     "postings": 2109,
+     "seconds": 19.5
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 720,
+     "newest": "2026-12-06",
+     "ok": 1,
+     "postings": 763,
+     "seconds": 0.61
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2459,
+     "newest": "2026-12-06",
+     "ok": 1,
+     "postings": 2617,
+     "seconds": 1.32
+    },
+    "workday": {
+     "errors": 19,
+     "jobs": 348,
+     "matches": 1742,
+     "newest": "2026-12-06",
+     "ok": 329,
+     "postings": 12699,
+     "seconds": 1013.53
+    }
+   },
+   "runner": "mac",
+   "seconds": 309.5
   }
  ],
  "version": 1,
