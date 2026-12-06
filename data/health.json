@@ -93,101 +93,20 @@
   "R6|lever:bestegg": {
    "opened_at": "2026-12-04T22:27:01+00:00"
   },
-  "R6|workday:bmo.wd3/privileged": {
-   "opened_at": "2026-12-05T21:28:26+00:00"
+  "R6|workday:barclays.wd3/external_career_site_barclays": {
+   "opened_at": "2026-12-06T02:43:02+00:00"
+  },
+  "R6|workday:haier.wd3/ge_appliances": {
+   "opened_at": "2026-12-06T02:43:02+00:00"
   },
   "R6|workday:mckesson.wd3/external_careers": {
    "opened_at": "2026-12-05T13:14:15+00:00"
-  },
-  "R6|workday:sallie-mae.wd5/careers": {
-   "opened_at": "2026-12-05T21:28:26+00:00"
   }
  },
  "last_health_ntfy_at": "2026-12-05T21:28:26+00:00",
- "last_run_at": "2026-12-05T21:28:26+00:00",
+ "last_run_at": "2026-12-06T02:43:02+00:00",
  "runner": "actions",
  "runs": [
-  {
-   "at": "2026-11-22T14:07:05+00:00",
-   "boards_polled": 799,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 157,
-     "matches": 345,
-     "newest": "2026-11-22",
-     "ok": 156,
-     "postings": 10831,
-     "seconds": 60.35
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 275,
-     "matches": 1022,
-     "newest": "2026-11-22",
-     "ok": 275,
-     "postings": 30270,
-     "seconds": 34.06
-    },
-    "lever": {
-     "errors": 2,
-     "jobs": 49,
-     "matches": 199,
-     "newest": "2026-11-22",
-     "ok": 47,
-     "postings": 2646,
-     "seconds": 69.49
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1218,
-     "newest": "2026-11-22",
-     "ok": 1,
-     "postings": 5126,
-     "seconds": 3.71
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 201,
-     "newest": "2026-11-21",
-     "ok": 25,
-     "postings": 2317,
-     "seconds": 18.81
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 766,
-     "newest": "2026-11-21",
-     "ok": 1,
-     "postings": 849,
-     "seconds": 0.45
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2343,
-     "newest": "2026-11-22",
-     "ok": 1,
-     "postings": 2507,
-     "seconds": 1.1
-    },
-    "workday": {
-     "errors": 68,
-     "jobs": 293,
-     "matches": 1508,
-     "newest": "2026-11-22",
-     "ok": 225,
-     "postings": 8725,
-     "seconds": 1543.09
-    }
-   },
-   "runner": "mac",
-   "seconds": 283.7
-  },
   {
    "at": "2026-11-22T14:37:01+00:00",
    "boards_polled": 799,
@@ -32506,6 +32425,87 @@
    },
    "runner": "actions",
    "seconds": 295.2
+  },
+  {
+   "at": "2026-12-06T02:43:02+00:00",
+   "boards_polled": 898,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 170,
+     "matches": 347,
+     "newest": "2026-12-06",
+     "ok": 169,
+     "postings": 10576,
+     "seconds": 18.87
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 294,
+     "matches": 1040,
+     "newest": "2026-12-05",
+     "ok": 294,
+     "postings": 31452,
+     "seconds": 18.53
+    },
+    "lever": {
+     "errors": 2,
+     "jobs": 55,
+     "matches": 198,
+     "newest": "2026-12-05",
+     "ok": 53,
+     "postings": 3597,
+     "seconds": 6.76
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1263,
+     "newest": "2026-12-06",
+     "ok": 1,
+     "postings": 5075,
+     "seconds": 0.32
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 29,
+     "matches": 164,
+     "newest": "2026-12-05",
+     "ok": 29,
+     "postings": 2109,
+     "seconds": 10.81
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 722,
+     "newest": "2026-12-06",
+     "ok": 1,
+     "postings": 765,
+     "seconds": 0.08
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2448,
+     "newest": "2026-12-05",
+     "ok": 1,
+     "postings": 2606,
+     "seconds": 0.38
+    },
+    "workday": {
+     "errors": 302,
+     "jobs": 350,
+     "matches": 189,
+     "newest": "2026-12-06",
+     "ok": 48,
+     "postings": 1575,
+     "seconds": 2118.87
+    }
+   },
+   "runner": "actions",
+   "seconds": 294.4
   }
  ],
  "version": 1,
