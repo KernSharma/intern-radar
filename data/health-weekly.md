@@ -1,29 +1,29 @@
-# intern-radar weekly health — 2026-W49
+# intern-radar weekly health — 2026-W50
 
-Runs this week: 273
+Runs this week: 136
 
 | family | matched postings | unique finds (30 d) |
 |---|---|---|
-| ashby | 94791 | 263 |
-| greenhouse | 281329 | 932 |
-| lever | 54320 | 184 |
-| simplify | 340504 | 943 |
-| smartrecruiters | 53161 | 288 |
-| speedyapply | 209439 | 405 |
-| vanshb03 | 637980 | 1725 |
-| workday | 408081 | 3583 |
+| ashby | 46573 | 264 |
+| greenhouse | 139520 | 907 |
+| lever | 26397 | 172 |
+| simplify | 171474 | 840 |
+| smartrecruiters | 24770 | 264 |
+| speedyapply | 102467 | 382 |
+| vanshb03 | 322008 | 1653 |
+| workday | 157049 | 2973 |
 
 ## Head start over simplify (median hours, n ≥ 5)
 
-- ashby: +0.0 h (n=102)
-- greenhouse: +0.0 h (n=267)
-- lever: +0.0 h (n=34)
-- smartrecruiters: +0.5 h (n=27)
-- speedyapply: +0.0 h (n=356)
+- ashby: +0.0 h (n=98)
+- greenhouse: +0.0 h (n=229)
+- lever: +0.0 h (n=26)
+- smartrecruiters: +5.3 h (n=24)
+- speedyapply: +0.0 h (n=303)
 - vanshb03: +277.0 h (n=7)
-- workday: +0.0 h (n=484)
+- workday: +0.0 h (n=439)
 
-## Disabled boards (200)
+## Disabled boards (203)
 
 - ashby:atomicsemi
 - ashby:f7d8749a-72d6-407c-bf98-292ea630c73a
@@ -39,7 +39,8 @@ Runs this week: 273
 - greenhouse:temporaltechnologies
 - greenhouse:visiersolutionsinc
 - greenhouse:webflow
-- lever:simberobotics
+- greenhouse:xai
+- lever:bestegg
 - workday:abglobal.wd1/abcampuscareers
 - workday:abinbev.wd1/usa
 - workday:acehardware.wd1/external
@@ -56,15 +57,14 @@ Runs this week: 273
 - workday:americanfidelity.wd5/external
 - workday:ameriprise.wd5/ameriprise
 - workday:aoins.wd5/concord
-- workday:archgroup.wd1/careers
 - workday:associatedbank.wd1/external_careers
+- workday:astrazeneca.wd3/careers
 - workday:astreya.wd5/life-at-astreya-opportunities
 - workday:atcllc.wd5/atcllc
 - workday:athene.wd5/athene_careers
 - workday:autodesk.wd1/ext
 - workday:autodesk.wd1/uni
 - workday:autostore.wd3/autostore
-- workday:avisbudget.wd1/abg_careers
 - workday:axcelis.wd1/axcelis
 - workday:bah.wd1/confidential
 - workday:barr.wd1/barrcareers
@@ -78,20 +78,20 @@ Runs this week: 273
 - workday:bpinternational.wd3/bpprivateexternalcareerssite
 - workday:bristolmyerssquibb.wd5/bms
 - workday:brookfield.wd5/brookfield
+- workday:brucepower.wd3/brucepower
 - workday:cae.wd3/career
 - workday:cai.wd5/computer_aid
 - workday:campbellsoup.wd5/externalcareers_globalsite
+- workday:capitalone.wd12/capital_one
 - workday:cat.wd5/caterpillarcareers
 - workday:cenovus.wd3/careers
 - workday:chamberlain.wd1/chamberlain_group
 - workday:chevron.wd5/university
-- workday:cibc.wd3/campus
-- workday:cibc.wd3/search
+- workday:cigna.wd5/cignacareers
 - workday:clr.wd5/clr_careers
-- workday:cmegroup.wd1/cme_careers
 - workday:cognex.wd1/external_career_site
+- workday:colliers.wd3/colliers-external-career-site
 - workday:comcast.wd5/comcast_careers
-- workday:commercebank.wd1/commercejobs
 - workday:conagrabrands.wd1/careers_us
 - workday:conocophillips.wd1/external
 - workday:coreandmain.wd1/coreandmain
@@ -124,8 +124,10 @@ Runs this week: 273
 - workday:gartner.wd5/ext
 - workday:gdit.wd5/external_career_site
 - workday:geaerospace.wd5/ge_externalsite
+- workday:gehc.wd5/gehc_externalsite
+- workday:gfs.wd5/usjobs-gen-gfs
 - workday:gilead.wd1/gileadcareers
-- workday:gnw.wd1/enact_mi
+- workday:greenheckgroup.wd5/external
 - workday:haier.wd3/ge_appliances
 - workday:homedepot.wd5/careerdepot
 - workday:hpe.wd5/acjobsite
@@ -136,32 +138,33 @@ Runs this week: 273
 - workday:igsenergy.wd1/igs
 - workday:ing.wd3/icsgblcor
 - workday:intel.wd1/external
+- workday:invesco.wd1/ivz
 - workday:jainglobal.wd5/externalsite
-- workday:jll.wd1/jllcareers
 - workday:kainos.wd3/kainos
 - workday:kenvue.wd5/kenvue
 - workday:landolakes.wd1/landolakes
-- workday:liveoakbancshares.wd1/live_oak
+- workday:lighting.wd3/jobs-and-careers
 - workday:liveramp.wd5/liverampcareers
 - workday:lseg.wd3/careers
 - workday:lthc.wd1/excellusbcbscareers
 - workday:lthc.wd1/univerahealthcarecareers
 - workday:magna.wd3/magna
+- workday:manulife.wd3/mfcjh_adminjobs
 - workday:manulife.wd3/mfcjh_jobs
 - workday:mastercard.wd1/campus
 - workday:mastercard.wd1/corporatecareers
+- workday:mckesson.wd3/covermymeds_external_careers
 - workday:mckesson.wd3/external_careers
 - workday:medline.wd5/medline
 - workday:medtronic.wd1/medtroniccareers
+- workday:medtronic.wd1/redeploymentmedtroniccareers
 - workday:meijer.wd5/meijer
 - workday:mfs.wd1/mfs-careers
 - workday:michelinhr.wd3/michelin
 - workday:microchiphr.wd5/external
 - workday:mii.wd5/universityrecruiting
-- workday:modernatx.wd1/m_tx
 - workday:moog.wd5/moog_external_career_site
 - workday:mpc.wd1/mpccareers
-- workday:mtb.wd5/campus
 - workday:myhrabc.wd5/global
 - workday:nb.wd1/nbcareers
 - workday:nebraskablue.wd1/bcbsne
@@ -182,31 +185,32 @@ Runs this week: 273
 - workday:polaris.wd5/polarisjobs
 - workday:premierinc.wd1/external_professional
 - workday:primient.wd1/external_careers
-- workday:pwc.wd3/us_entry_level_careers
-- workday:qtsdatacenters.wd5/qts
-- workday:raymondjames.wd1/raymondjamesearlycareers
 - workday:rbc.wd3/externalprivatepostingstudents
 - workday:rbc.wd3/rbcearlytalent1
 - workday:rbc.wd3/rbcglobal1
 - workday:relx.wd3/lexisnexislegal
 - workday:repsol.wd3/repsol
 - workday:roberthalf.wd1/protivitina
+- workday:roche.wd3/roche-ext
 - workday:rockwoolgroup.wd3/rockwool
 - workday:roguefitness.wd1/roguefitness_external_careers
 - workday:rsm.wd1/rsmcareers
 - workday:ryan.wd1/students-graduates
 - workday:ryancompanies.wd5/ryancompanies
 - workday:sailpoint.wd1/sailpoint
+- workday:sbdinc.wd1/stanley_black_decker_career_site
 - workday:simon.wd1/simon
 - workday:snapchat.wd1/snap
 - workday:sonyglobal.wd1/sony_europe_careers
 - workday:sonyglobal.wd1/sonyglobalcareers
+- workday:southstatebank.wd5/external
 - workday:spe.wd1/sonypicturesentertainment
 - workday:spectrumhealth.wd5/corewellhealthcareers
 - workday:spgi.wd5/kensho_careers
 - workday:sunlife.wd3/campus
 - workday:swa.wd1/external
 - workday:taylor.wd1/external
+- workday:tcenergy.wd3/career_site_tc
 - workday:tel.wd3/tel-careers
 - workday:thehartford.wd5/careers_external
 - workday:thehartford.wd5/careers_restricted
@@ -215,18 +219,17 @@ Runs this week: 273
 - workday:transamerica.wd5/auk_jobsite
 - workday:troweprice.wd5/troweprice
 - workday:truist.wd1/careers
+- workday:usaa.wd1/usaajobswd
 - workday:usbank.wd1/us_bank_careers
-- workday:usfoods.wd1/usfoodscareersexternal
 - workday:visa.wd5/visa_talent_portal
 - workday:vsp.wd1/vspvisioncareers
 - workday:wawa.wd1/careers
 - workday:wellington.wd5/campus
 - workday:wellington.wd5/external
-- workday:wexinc.wd5/wexinc
 - workday:wf.wd1/wellsfargojobs
 - workday:xcelenergy.wd1/external
 
-## Deep (consider pinning) boards (57)
+## Deep (consider pinning) boards (58)
 
 - workday:asml.wd3/asmlext1
 - workday:astrazeneca.wd3/careers
@@ -244,6 +247,7 @@ Runs this week: 273
 - workday:disney.wd5/disneycareerdc
 - workday:dowjones.wd1/dow_jones_career
 - workday:ecolab.wd1/ecolab_external
+- workday:elevancehealth.wd1/ant
 - workday:fis.wd5/searchjobs
 - workday:freddiemac.wd5/external
 - workday:geaerospace.wd5/ge_externalsite
