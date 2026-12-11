@@ -78,104 +78,23 @@
   "R6|ashby:lendable": {
    "opened_at": "2026-12-09T13:37:04+00:00"
   },
-  "R6|ashby:whatnot": {
-   "opened_at": "2026-12-11T10:07:03+00:00"
-  },
   "R6|greenhouse:drivewealth": {
    "opened_at": "2026-12-11T07:07:00+00:00"
   },
   "R6|workday:astrazeneca.wd3/alexion": {
    "opened_at": "2026-12-11T03:37:04+00:00"
   },
+  "R6|workday:roche.wd3/roche-ext": {
+   "opened_at": "2026-12-11T10:37:03+00:00"
+  },
   "R6|workday:td.wd3/td_bank_careers": {
    "opened_at": "2026-12-11T03:37:04+00:00"
   }
  },
  "last_health_ntfy_at": "2026-12-11T08:37:05+00:00",
- "last_run_at": "2026-12-11T10:07:03+00:00",
+ "last_run_at": "2026-12-11T10:37:03+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-27T13:07:05+00:00",
-   "boards_polled": 822,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 162,
-     "matches": 355,
-     "newest": "2026-11-27",
-     "ok": 161,
-     "postings": 10424,
-     "seconds": 25.91
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 284,
-     "matches": 1042,
-     "newest": "2026-11-27",
-     "ok": 284,
-     "postings": 30584,
-     "seconds": 35.7
-    },
-    "lever": {
-     "errors": 3,
-     "jobs": 52,
-     "matches": 200,
-     "newest": "2026-11-25",
-     "ok": 49,
-     "postings": 3493,
-     "seconds": 80.11
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1227,
-     "newest": "2026-11-27",
-     "ok": 1,
-     "postings": 5081,
-     "seconds": 0.63
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 196,
-     "newest": "2026-11-26",
-     "ok": 25,
-     "postings": 2326,
-     "seconds": 13.04
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 777,
-     "newest": "2026-11-27",
-     "ok": 1,
-     "postings": 850,
-     "seconds": 0.31
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2329,
-     "newest": "2026-11-26",
-     "ok": 1,
-     "postings": 2486,
-     "seconds": 0.33
-    },
-    "workday": {
-     "errors": 106,
-     "jobs": 299,
-     "matches": 1148,
-     "newest": "2026-11-27",
-     "ok": 193,
-     "postings": 7194,
-     "seconds": 1807.0
-    }
-   },
-   "runner": "mac",
-   "seconds": 310.1
-  },
   {
    "at": "2026-11-27T13:37:05+00:00",
    "boards_polled": 823,
@@ -32494,6 +32413,87 @@
    },
    "runner": "mac",
    "seconds": 433.7
+  },
+  {
+   "at": "2026-12-11T10:37:03+00:00",
+   "boards_polled": 928,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 173,
+     "matches": 357,
+     "newest": "2026-12-11",
+     "ok": 173,
+     "postings": 10423,
+     "seconds": 84.37
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 299,
+     "matches": 1026,
+     "newest": "2026-12-11",
+     "ok": 299,
+     "postings": 31778,
+     "seconds": 54.48
+    },
+    "lever": {
+     "errors": 2,
+     "jobs": 58,
+     "matches": 204,
+     "newest": "2026-12-11",
+     "ok": 56,
+     "postings": 3687,
+     "seconds": 661.74
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1278,
+     "newest": "2026-12-11",
+     "ok": 1,
+     "postings": 5058,
+     "seconds": 15.52
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 27,
+     "matches": 163,
+     "newest": "2026-12-11",
+     "ok": 27,
+     "postings": 2097,
+     "seconds": 18.42
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 740,
+     "newest": "2026-12-11",
+     "ok": 1,
+     "postings": 776,
+     "seconds": 0.52
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2536,
+     "newest": "2026-12-11",
+     "ok": 1,
+     "postings": 2683,
+     "seconds": 1.59
+    },
+    "workday": {
+     "errors": 42,
+     "jobs": 371,
+     "matches": 1565,
+     "newest": "2026-12-11",
+     "ok": 329,
+     "postings": 13044,
+     "seconds": 1410.5
+    }
+   },
+   "runner": "mac",
+   "seconds": 567.6
   }
  ],
  "version": 1,
