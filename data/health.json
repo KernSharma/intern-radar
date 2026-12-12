@@ -78,95 +78,23 @@
   "R6|workday:kiongroup.wd3/kion_scs": {
    "opened_at": "2026-12-12T11:37:03+00:00"
   },
+  "R6|workday:mckesson.wd3/sourcer_on_req": {
+   "opened_at": "2026-12-12T12:07:05+00:00"
+  },
+  "R6|workday:ngc.wd1/northrop_grumman_external_site": {
+   "opened_at": "2026-12-12T12:07:05+00:00"
+  },
   "R6|workday:td.wd3/td_bank_careers": {
    "opened_at": "2026-12-11T03:37:04+00:00"
+  },
+  "R6|workday:vhr-epri.wd1/epricareers": {
+   "opened_at": "2026-12-12T12:07:05+00:00"
   }
  },
  "last_health_ntfy_at": "2026-12-12T09:37:05+00:00",
- "last_run_at": "2026-12-12T11:37:03+00:00",
+ "last_run_at": "2026-12-12T12:07:05+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-28T13:07:05+00:00",
-   "boards_polled": 848,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 162,
-     "matches": 349,
-     "newest": "2026-11-28",
-     "ok": 161,
-     "postings": 10423,
-     "seconds": 28.73
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 284,
-     "matches": 1037,
-     "newest": "2026-11-28",
-     "ok": 284,
-     "postings": 30590,
-     "seconds": 35.86
-    },
-    "lever": {
-     "errors": 3,
-     "jobs": 52,
-     "matches": 200,
-     "newest": "2026-11-27",
-     "ok": 49,
-     "postings": 3478,
-     "seconds": 45.82
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1303,
-     "newest": "2026-11-28",
-     "ok": 1,
-     "postings": 5310,
-     "seconds": 0.66
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 194,
-     "newest": "2026-11-27",
-     "ok": 25,
-     "postings": 2318,
-     "seconds": 13.52
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 786,
-     "newest": "2026-11-27",
-     "ok": 1,
-     "postings": 857,
-     "seconds": 0.25
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2336,
-     "newest": "2026-11-28",
-     "ok": 1,
-     "postings": 2491,
-     "seconds": 0.41
-    },
-    "workday": {
-     "errors": 114,
-     "jobs": 325,
-     "matches": 1196,
-     "newest": "2026-11-28",
-     "ok": 211,
-     "postings": 8100,
-     "seconds": 1987.41
-    }
-   },
-   "runner": "mac",
-   "seconds": 308.4
-  },
   {
    "at": "2026-11-28T13:37:05+00:00",
    "boards_polled": 845,
@@ -32485,6 +32413,87 @@
    },
    "runner": "mac",
    "seconds": 608.1
+  },
+  {
+   "at": "2026-12-12T12:07:05+00:00",
+   "boards_polled": 936,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 174,
+     "matches": 358,
+     "newest": "2026-12-12",
+     "ok": 173,
+     "postings": 10424,
+     "seconds": 73.0
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 301,
+     "matches": 1011,
+     "newest": "2026-12-11",
+     "ok": 301,
+     "postings": 31906,
+     "seconds": 85.03
+    },
+    "lever": {
+     "errors": 2,
+     "jobs": 58,
+     "matches": 202,
+     "newest": "2026-12-11",
+     "ok": 56,
+     "postings": 3663,
+     "seconds": 402.5
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1291,
+     "newest": "2026-12-12",
+     "ok": 1,
+     "postings": 5048,
+     "seconds": 39.42
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 27,
+     "matches": 166,
+     "newest": "2026-12-12",
+     "ok": 27,
+     "postings": 2076,
+     "seconds": 16.17
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 734,
+     "newest": "2026-12-12",
+     "ok": 1,
+     "postings": 769,
+     "seconds": 0.31
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2551,
+     "newest": "2026-12-11",
+     "ok": 1,
+     "postings": 2698,
+     "seconds": 5.1
+    },
+    "workday": {
+     "errors": 233,
+     "jobs": 376,
+     "matches": 686,
+     "newest": "2026-12-12",
+     "ok": 143,
+     "postings": 5433,
+     "seconds": 2541.09
+    }
+   },
+   "runner": "mac",
+   "seconds": 598.8
   }
  ],
  "version": 1,
