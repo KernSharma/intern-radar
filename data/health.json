@@ -90,98 +90,20 @@
   "R5|deep-crawl workday:visa.wd5/visa_talent_portal": {
    "opened_at": "2026-11-15T01:16:48+00:00"
   },
+  "R6|workday:cibc.wd3/search": {
+   "opened_at": "2026-12-15T18:37:01+00:00"
+  },
   "R6|workday:paloaltonetworks.wd5/hidden-private-pawn-temp-gateway-147258369": {
    "opened_at": "2026-12-15T00:37:06+00:00"
   },
-  "R6|workday:renishaw.wd3/renishaw": {
-   "opened_at": "2026-12-15T07:07:05+00:00"
+  "R6|workday:sec.wd3/samsung_careers": {
+   "opened_at": "2026-12-15T18:37:01+00:00"
   }
  },
- "last_health_ntfy_at": "2026-12-15T05:07:05+00:00",
- "last_run_at": "2026-12-15T07:07:05+00:00",
+ "last_health_ntfy_at": "2026-12-15T18:37:01+00:00",
+ "last_run_at": "2026-12-15T18:37:01+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-30T03:37:00+00:00",
-   "boards_polled": 851,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 0,
-     "jobs": 161,
-     "matches": 349,
-     "newest": "2026-11-30",
-     "ok": 161,
-     "postings": 10421,
-     "seconds": 27.75
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 286,
-     "matches": 1034,
-     "newest": "2026-11-29",
-     "ok": 286,
-     "postings": 30739,
-     "seconds": 42.5
-    },
-    "lever": {
-     "errors": 2,
-     "jobs": 51,
-     "matches": 200,
-     "newest": "2026-11-29",
-     "ok": 49,
-     "postings": 3474,
-     "seconds": 37.39
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1302,
-     "newest": "2026-11-29",
-     "ok": 1,
-     "postings": 5296,
-     "seconds": 0.94
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 194,
-     "newest": "2026-11-27",
-     "ok": 25,
-     "postings": 2318,
-     "seconds": 13.15
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 777,
-     "newest": "2026-11-29",
-     "ok": 1,
-     "postings": 832,
-     "seconds": 0.34
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2332,
-     "newest": "2026-11-29",
-     "ok": 1,
-     "postings": 2487,
-     "seconds": 0.61
-    },
-    "workday": {
-     "errors": 34,
-     "jobs": 328,
-     "matches": 1652,
-     "newest": "2026-11-30",
-     "ok": 294,
-     "postings": 13132,
-     "seconds": 777.04
-    }
-   },
-   "runner": "mac",
-   "seconds": 159.7
-  },
   {
    "at": "2026-11-30T14:07:05+00:00",
    "boards_polled": 848,
@@ -32500,6 +32422,87 @@
    },
    "runner": "mac",
    "seconds": 527.0
+  },
+  {
+   "at": "2026-12-15T18:37:01+00:00",
+   "boards_polled": 957,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 177,
+     "matches": 344,
+     "newest": "2026-12-15",
+     "ok": 176,
+     "postings": 10480,
+     "seconds": 56.19
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 309,
+     "matches": 965,
+     "newest": "2026-12-15",
+     "ok": 309,
+     "postings": 32155,
+     "seconds": 41.63
+    },
+    "lever": {
+     "errors": 2,
+     "jobs": 60,
+     "matches": 205,
+     "newest": "2026-12-15",
+     "ok": 58,
+     "postings": 3640,
+     "seconds": 70.39
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1342,
+     "newest": "2026-12-15",
+     "ok": 1,
+     "postings": 5099,
+     "seconds": 2.08
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 29,
+     "matches": 151,
+     "newest": "2026-12-15",
+     "ok": 29,
+     "postings": 1942,
+     "seconds": 12.99
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 718,
+     "newest": "2026-12-15",
+     "ok": 1,
+     "postings": 751,
+     "seconds": 0.2
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2656,
+     "newest": "2026-12-15",
+     "ok": 1,
+     "postings": 2804,
+     "seconds": 0.59
+    },
+    "workday": {
+     "errors": 77,
+     "jobs": 382,
+     "matches": 1454,
+     "newest": "2026-12-15",
+     "ok": 305,
+     "postings": 11900,
+     "seconds": 1806.33
+    }
+   },
+   "runner": "mac",
+   "seconds": 318.4
   }
  ],
  "version": 1,
