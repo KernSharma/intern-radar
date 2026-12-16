@@ -90,8 +90,11 @@
   "R5|deep-crawl workday:visa.wd5/visa_talent_portal": {
    "opened_at": "2026-11-15T01:16:48+00:00"
   },
-  "R6|ashby:whatnot": {
-   "opened_at": "2026-12-16T02:37:02+00:00"
+  "R6|lever:simberobotics": {
+   "opened_at": "2026-12-16T03:07:05+00:00"
+  },
+  "R6|workday:leonardocompany.wd3/leonardocareersite": {
+   "opened_at": "2026-12-16T03:07:05+00:00"
   },
   "R6|workday:paloaltonetworks.wd5/hidden-private-pawn-temp-gateway-147258369": {
    "opened_at": "2026-12-15T00:37:06+00:00"
@@ -101,90 +104,9 @@
   }
  },
  "last_health_ntfy_at": "2026-12-16T01:37:05+00:00",
- "last_run_at": "2026-12-16T02:37:02+00:00",
+ "last_run_at": "2026-12-16T03:07:05+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-11-30T19:07:05+00:00",
-   "boards_polled": 846,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 162,
-     "matches": 344,
-     "newest": "2026-11-30",
-     "ok": 161,
-     "postings": 10376,
-     "seconds": 27.9
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 284,
-     "matches": 1012,
-     "newest": "2026-11-30",
-     "ok": 284,
-     "postings": 30514,
-     "seconds": 92.43
-    },
-    "lever": {
-     "errors": 3,
-     "jobs": 52,
-     "matches": 201,
-     "newest": "2026-11-30",
-     "ok": 49,
-     "postings": 3461,
-     "seconds": 133.15
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1271,
-     "newest": "2026-11-30",
-     "ok": 1,
-     "postings": 5208,
-     "seconds": 0.62
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 25,
-     "matches": 196,
-     "newest": "2026-11-30",
-     "ok": 25,
-     "postings": 2324,
-     "seconds": 12.95
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 777,
-     "newest": "2026-11-29",
-     "ok": 1,
-     "postings": 832,
-     "seconds": 0.17
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2304,
-     "newest": "2026-11-30",
-     "ok": 1,
-     "postings": 2458,
-     "seconds": 0.38
-    },
-    "workday": {
-     "errors": 41,
-     "jobs": 323,
-     "matches": 1649,
-     "newest": "2026-11-30",
-     "ok": 282,
-     "postings": 18087,
-     "seconds": 1654.46
-    }
-   },
-   "runner": "mac",
-   "seconds": 338.6
-  },
   {
    "at": "2026-11-30T19:39:30+00:00",
    "boards_polled": 711,
@@ -32503,6 +32425,87 @@
    },
    "runner": "mac",
    "seconds": 207.4
+  },
+  {
+   "at": "2026-12-16T03:07:05+00:00",
+   "boards_polled": 950,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 176,
+     "matches": 350,
+     "newest": "2026-12-16",
+     "ok": 176,
+     "postings": 10437,
+     "seconds": 52.74
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 303,
+     "matches": 966,
+     "newest": "2026-12-15",
+     "ok": 303,
+     "postings": 31802,
+     "seconds": 45.69
+    },
+    "lever": {
+     "errors": 2,
+     "jobs": 60,
+     "matches": 203,
+     "newest": "2026-12-16",
+     "ok": 58,
+     "postings": 3647,
+     "seconds": 91.87
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1344,
+     "newest": "2026-12-16",
+     "ok": 1,
+     "postings": 5106,
+     "seconds": 8.98
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 28,
+     "matches": 152,
+     "newest": "2026-12-16",
+     "ok": 28,
+     "postings": 1985,
+     "seconds": 11.99
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 718,
+     "newest": "2026-12-16",
+     "ok": 1,
+     "postings": 751,
+     "seconds": 0.43
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2668,
+     "newest": "2026-12-16",
+     "ok": 1,
+     "postings": 2817,
+     "seconds": 2.79
+    },
+    "workday": {
+     "errors": 75,
+     "jobs": 383,
+     "matches": 1457,
+     "newest": "2026-12-16",
+     "ok": 308,
+     "postings": 12368,
+     "seconds": 1765.87
+    }
+   },
+   "runner": "mac",
+   "seconds": 322.6
   }
  ],
  "version": 1,
