@@ -45,6 +45,9 @@
   "R5|deep-crawl workday:paloaltonetworks.wd5/hidden-private-pawn-temp-gateway-147258369": {
    "opened_at": "2026-12-11T10:07:03+00:00"
   },
+  "R5|deep-crawl workday:pwc.wd3/us_entry_level_careers": {
+   "opened_at": "2026-12-19T21:11:26+00:00"
+  },
   "R5|deep-crawl workday:roche.wd3/roche-ext": {
    "opened_at": "2026-12-13T16:07:05+00:00"
   },
@@ -76,91 +79,10 @@
    "opened_at": "2026-12-19T18:41:54+00:00"
   }
  },
- "last_health_ntfy_at": "2026-12-19T13:08:55+00:00",
- "last_run_at": "2026-12-19T18:41:54+00:00",
- "runner": "mac",
+ "last_health_ntfy_at": "2026-12-19T21:11:26+00:00",
+ "last_run_at": "2026-12-19T21:11:26+00:00",
+ "runner": "actions",
  "runs": [
-  {
-   "at": "2026-12-04T18:07:00+00:00",
-   "boards_polled": 874,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 165,
-     "matches": 337,
-     "newest": "2026-12-04",
-     "ok": 164,
-     "postings": 10401,
-     "seconds": 28.07
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 289,
-     "matches": 1025,
-     "newest": "2026-12-04",
-     "ok": 289,
-     "postings": 31187,
-     "seconds": 37.09
-    },
-    "lever": {
-     "errors": 3,
-     "jobs": 54,
-     "matches": 197,
-     "newest": "2026-12-04",
-     "ok": 51,
-     "postings": 3583,
-     "seconds": 123.58
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1248,
-     "newest": "2026-12-04",
-     "ok": 1,
-     "postings": 4846,
-     "seconds": 0.59
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 27,
-     "matches": 178,
-     "newest": "2026-12-04",
-     "ok": 27,
-     "postings": 2195,
-     "seconds": 12.47
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 747,
-     "newest": "2026-12-04",
-     "ok": 1,
-     "postings": 793,
-     "seconds": 0.24
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2417,
-     "newest": "2026-12-04",
-     "ok": 1,
-     "postings": 2574,
-     "seconds": 0.37
-    },
-    "workday": {
-     "errors": 18,
-     "jobs": 339,
-     "matches": 1671,
-     "newest": "2026-12-04",
-     "ok": 321,
-     "postings": 14092,
-     "seconds": 881.85
-    }
-   },
-   "runner": "mac",
-   "seconds": 222.4
-  },
   {
    "at": "2026-12-04T18:37:04+00:00",
    "boards_polled": 874,
@@ -32479,6 +32401,87 @@
    },
    "runner": "mac",
    "seconds": 512.2
+  },
+  {
+   "at": "2026-12-19T21:11:26+00:00",
+   "boards_polled": 997,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 182,
+     "matches": 353,
+     "newest": "2026-12-19",
+     "ok": 182,
+     "postings": 10679,
+     "seconds": 19.99
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 317,
+     "matches": 972,
+     "newest": "2026-12-19",
+     "ok": 317,
+     "postings": 32639,
+     "seconds": 36.27
+    },
+    "lever": {
+     "errors": 2,
+     "jobs": 62,
+     "matches": 201,
+     "newest": "2026-12-19",
+     "ok": 60,
+     "postings": 3672,
+     "seconds": 90.29
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1443,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 5156,
+     "seconds": 0.37
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 32,
+     "matches": 154,
+     "newest": "2026-12-19",
+     "ok": 32,
+     "postings": 2098,
+     "seconds": 13.25
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 663,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 689,
+     "seconds": 0.19
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2781,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 2931,
+     "seconds": 0.19
+    },
+    "workday": {
+     "errors": 299,
+     "jobs": 404,
+     "matches": 329,
+     "newest": "2026-12-19",
+     "ok": 105,
+     "postings": 4829,
+     "seconds": 2442.77
+    }
+   },
+   "runner": "actions",
+   "seconds": 392.7
   }
  ],
  "version": 1,
