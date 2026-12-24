@@ -81,101 +81,17 @@
   "R5|deep-crawl workday:visa.wd5/visa_talent_portal": {
    "opened_at": "2026-11-15T01:16:48+00:00"
   },
-  "R6|workday:aggreko.wd3/aggreko_careers_1": {
-   "opened_at": "2026-12-24T13:07:00+00:00"
-  },
   "R6|workday:astrazeneca.wd3/careers": {
    "opened_at": "2026-12-23T10:07:04+00:00"
   },
-  "R6|workday:vhr-epri.wd1/epricareers": {
-   "opened_at": "2026-12-24T13:07:00+00:00"
+  "R6|workday:barclays.wd3/external_career_site_barclays": {
+   "opened_at": "2026-12-24T13:37:00+00:00"
   }
  },
  "last_health_ntfy_at": "2026-12-24T10:37:05+00:00",
- "last_run_at": "2026-12-24T13:07:00+00:00",
+ "last_run_at": "2026-12-24T13:37:00+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-12-11T12:07:05+00:00",
-   "boards_polled": 929,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 174,
-     "matches": 357,
-     "newest": "2026-12-11",
-     "ok": 173,
-     "postings": 10424,
-     "seconds": 57.59
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 299,
-     "matches": 1026,
-     "newest": "2026-12-11",
-     "ok": 299,
-     "postings": 31774,
-     "seconds": 56.4
-    },
-    "lever": {
-     "errors": 2,
-     "jobs": 58,
-     "matches": 204,
-     "newest": "2026-12-11",
-     "ok": 56,
-     "postings": 3687,
-     "seconds": 577.57
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1285,
-     "newest": "2026-12-11",
-     "ok": 1,
-     "postings": 5072,
-     "seconds": 19.1
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 27,
-     "matches": 163,
-     "newest": "2026-12-11",
-     "ok": 27,
-     "postings": 2098,
-     "seconds": 17.59
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 740,
-     "newest": "2026-12-11",
-     "ok": 1,
-     "postings": 776,
-     "seconds": 0.35
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2539,
-     "newest": "2026-12-11",
-     "ok": 1,
-     "postings": 2686,
-     "seconds": 1.28
-    },
-    "workday": {
-     "errors": 24,
-     "jobs": 371,
-     "matches": 1767,
-     "newest": "2026-12-11",
-     "ok": 347,
-     "postings": 14203,
-     "seconds": 1030.76
-    }
-   },
-   "runner": "mac",
-   "seconds": 471.4
-  },
   {
    "at": "2026-12-11T12:37:03+00:00",
    "boards_polled": 928,
@@ -32494,6 +32410,87 @@
    },
    "runner": "mac",
    "seconds": 230.0
+  },
+  {
+   "at": "2026-12-24T13:37:00+00:00",
+   "boards_polled": 986,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 176,
+     "matches": 335,
+     "newest": "2026-12-24",
+     "ok": 175,
+     "postings": 10355,
+     "seconds": 34.43
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 311,
+     "matches": 942,
+     "newest": "2026-12-24",
+     "ok": 311,
+     "postings": 32266,
+     "seconds": 44.42
+    },
+    "lever": {
+     "errors": 1,
+     "jobs": 61,
+     "matches": 199,
+     "newest": "2026-12-23",
+     "ok": 60,
+     "postings": 3657,
+     "seconds": 132.66
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1456,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 5144,
+     "seconds": 3.1
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 33,
+     "matches": 154,
+     "newest": "2026-12-24",
+     "ok": 33,
+     "postings": 2190,
+     "seconds": 13.65
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 634,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 658,
+     "seconds": 0.3
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2840,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 2990,
+     "seconds": 1.38
+    },
+    "workday": {
+     "errors": 27,
+     "jobs": 405,
+     "matches": 1701,
+     "newest": "2026-12-24",
+     "ok": 378,
+     "postings": 15137,
+     "seconds": 923.54
+    }
+   },
+   "runner": "mac",
+   "seconds": 227.5
   }
  ],
  "version": 1,
