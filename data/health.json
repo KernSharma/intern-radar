@@ -63,98 +63,23 @@
   "R5|deep-crawl workday:usaa.wd1/usaajobswd": {
    "opened_at": "2026-12-04T17:37:05+00:00"
   },
+  "R6|workday:barclays.wd3/external_career_site_barclays": {
+   "opened_at": "2026-12-27T11:07:04+00:00"
+  },
   "R6|workday:freseniusmedicalcare.wd3/fme": {
    "opened_at": "2026-12-26T05:37:04+00:00"
   },
   "R6|workday:valeo.wd3/valeo_jobs": {
    "opened_at": "2026-12-25T23:37:04+00:00"
+  },
+  "R6|workday:vhr-epri.wd1/epricareers": {
+   "opened_at": "2026-12-27T11:07:04+00:00"
   }
  },
  "last_health_ntfy_at": "2026-12-27T08:37:06+00:00",
- "last_run_at": "2026-12-27T10:37:02+00:00",
+ "last_run_at": "2026-12-27T11:07:04+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-12-16T04:07:05+00:00",
-   "boards_polled": 951,
-   "boards_skipped_budget": 0,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 177,
-     "matches": 350,
-     "newest": "2026-12-16",
-     "ok": 176,
-     "postings": 10441,
-     "seconds": 58.42
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 303,
-     "matches": 966,
-     "newest": "2026-12-15",
-     "ok": 303,
-     "postings": 31800,
-     "seconds": 95.45
-    },
-    "lever": {
-     "errors": 2,
-     "jobs": 60,
-     "matches": 203,
-     "newest": "2026-12-16",
-     "ok": 58,
-     "postings": 3647,
-     "seconds": 156.21
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1344,
-     "newest": "2026-12-16",
-     "ok": 1,
-     "postings": 5105,
-     "seconds": 3.61
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 28,
-     "matches": 152,
-     "newest": "2026-12-16",
-     "ok": 28,
-     "postings": 1985,
-     "seconds": 12.59
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 718,
-     "newest": "2026-12-16",
-     "ok": 1,
-     "postings": 751,
-     "seconds": 0.4
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2672,
-     "newest": "2026-12-16",
-     "ok": 1,
-     "postings": 2821,
-     "seconds": 1.09
-    },
-    "workday": {
-     "errors": 38,
-     "jobs": 383,
-     "matches": 1651,
-     "newest": "2026-12-16",
-     "ok": 345,
-     "postings": 13784,
-     "seconds": 1092.06
-    }
-   },
-   "runner": "mac",
-   "seconds": 279.0
-  },
   {
    "at": "2026-12-16T04:37:05+00:00",
    "boards_polled": 949,
@@ -32473,6 +32398,87 @@
    },
    "runner": "mac",
    "seconds": 206.5
+  },
+  {
+   "at": "2026-12-27T11:07:04+00:00",
+   "boards_polled": 999,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 177,
+     "matches": 346,
+     "newest": "2026-12-26",
+     "ok": 176,
+     "postings": 10337,
+     "seconds": 34.89
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 314,
+     "matches": 968,
+     "newest": "2026-12-27",
+     "ok": 314,
+     "postings": 32777,
+     "seconds": 42.37
+    },
+    "lever": {
+     "errors": 1,
+     "jobs": 57,
+     "matches": 198,
+     "newest": "2026-12-24",
+     "ok": 56,
+     "postings": 3178,
+     "seconds": 79.68
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1701,
+     "newest": "2026-12-27",
+     "ok": 1,
+     "postings": 5728,
+     "seconds": 2.96
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 34,
+     "matches": 161,
+     "newest": "2026-12-27",
+     "ok": 34,
+     "postings": 2209,
+     "seconds": 15.45
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 647,
+     "newest": "2026-12-26",
+     "ok": 1,
+     "postings": 670,
+     "seconds": 0.29
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2964,
+     "newest": "2026-12-27",
+     "ok": 1,
+     "postings": 3114,
+     "seconds": 0.53
+    },
+    "workday": {
+     "errors": 23,
+     "jobs": 417,
+     "matches": 1844,
+     "newest": "2026-12-27",
+     "ok": 394,
+     "postings": 15519,
+     "seconds": 821.9
+    }
+   },
+   "runner": "mac",
+   "seconds": 184.4
   }
  ],
  "version": 1,
