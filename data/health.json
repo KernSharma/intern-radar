@@ -63,101 +63,20 @@
   "R5|deep-crawl workday:usaa.wd1/usaajobswd": {
    "opened_at": "2026-12-04T17:37:05+00:00"
   },
-  "R6|lever:simberobotics": {
-   "opened_at": "2026-12-27T14:37:00+00:00"
-  },
   "R6|workday:freseniusmedicalcare.wd3/fme": {
    "opened_at": "2026-12-26T05:37:04+00:00"
+  },
+  "R6|workday:osv-edf.wd5/confidential": {
+   "opened_at": "2026-12-27T15:07:03+00:00"
   },
   "R6|workday:valeo.wd3/valeo_jobs": {
    "opened_at": "2026-12-25T23:37:04+00:00"
   }
  },
- "last_health_ntfy_at": "2026-12-27T08:37:06+00:00",
- "last_run_at": "2026-12-27T14:37:00+00:00",
+ "last_health_ntfy_at": "2026-12-27T15:07:03+00:00",
+ "last_run_at": "2026-12-27T15:07:03+00:00",
  "runner": "mac",
  "runs": [
-  {
-   "at": "2026-12-16T08:07:05+00:00",
-   "boards_polled": 870,
-   "boards_skipped_budget": 85,
-   "families": {
-    "ashby": {
-     "errors": 1,
-     "jobs": 177,
-     "matches": 350,
-     "newest": "2026-12-16",
-     "ok": 176,
-     "postings": 10442,
-     "seconds": 163.19
-    },
-    "greenhouse": {
-     "errors": 0,
-     "jobs": 305,
-     "matches": 969,
-     "newest": "2026-12-16",
-     "ok": 305,
-     "postings": 31753,
-     "seconds": 95.52
-    },
-    "lever": {
-     "errors": 2,
-     "jobs": 60,
-     "matches": 203,
-     "newest": "2026-12-16",
-     "ok": 58,
-     "postings": 3647,
-     "seconds": 739.35
-    },
-    "simplify": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 1338,
-     "newest": "2026-12-16",
-     "ok": 1,
-     "postings": 5079,
-     "seconds": 117.12
-    },
-    "smartrecruiters": {
-     "errors": 0,
-     "jobs": 28,
-     "matches": 152,
-     "newest": "2026-12-16",
-     "ok": 28,
-     "postings": 1974,
-     "seconds": 18.04
-    },
-    "speedyapply": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 715,
-     "newest": "2026-12-16",
-     "ok": 1,
-     "postings": 742,
-     "seconds": 0.51
-    },
-    "vanshb03": {
-     "errors": 0,
-     "jobs": 1,
-     "matches": 2681,
-     "newest": "2026-12-16",
-     "ok": 1,
-     "postings": 2830,
-     "seconds": 20.04
-    },
-    "workday": {
-     "errors": 22,
-     "jobs": 300,
-     "matches": 1265,
-     "newest": "2026-12-16",
-     "ok": 278,
-     "postings": 11416,
-     "seconds": 1053.37
-    }
-   },
-   "runner": "mac",
-   "seconds": 623.0
-  },
   {
    "at": "2026-12-16T08:37:06+00:00",
    "boards_polled": 949,
@@ -32476,6 +32395,87 @@
    },
    "runner": "mac",
    "seconds": 194.2
+  },
+  {
+   "at": "2026-12-27T15:07:03+00:00",
+   "boards_polled": 996,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 1,
+     "jobs": 176,
+     "matches": 346,
+     "newest": "2026-12-26",
+     "ok": 175,
+     "postings": 10310,
+     "seconds": 42.07
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 314,
+     "matches": 968,
+     "newest": "2026-12-27",
+     "ok": 314,
+     "postings": 32773,
+     "seconds": 45.33
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 56,
+     "matches": 198,
+     "newest": "2026-12-24",
+     "ok": 56,
+     "postings": 3178,
+     "seconds": 61.95
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 1702,
+     "newest": "2026-12-27",
+     "ok": 1,
+     "postings": 5724,
+     "seconds": 4.63
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 33,
+     "matches": 161,
+     "newest": "2026-12-27",
+     "ok": 33,
+     "postings": 2195,
+     "seconds": 19.47
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 647,
+     "newest": "2026-12-26",
+     "ok": 1,
+     "postings": 670,
+     "seconds": 0.49
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2968,
+     "newest": "2026-12-27",
+     "ok": 1,
+     "postings": 3118,
+     "seconds": 1.9
+    },
+    "workday": {
+     "errors": 21,
+     "jobs": 417,
+     "matches": 1804,
+     "newest": "2026-12-27",
+     "ok": 396,
+     "postings": 15668,
+     "seconds": 849.22
+    }
+   },
+   "runner": "mac",
+   "seconds": 188.3
   }
  ],
  "version": 1,
