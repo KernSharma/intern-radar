@@ -1,26 +1,26 @@
-# intern-radar weekly health — 2026-W52
+# intern-radar weekly health — 2026-W53
 
-Runs this week: 172
+Runs this week: 267
 
 | family | matched postings | unique finds (30 d) |
 |---|---|---|
-| ashby | 60495 | 268 |
-| greenhouse | 167145 | 930 |
-| lever | 34487 | 179 |
-| simplify | 239301 | 1012 |
-| smartrecruiters | 26070 | 225 |
-| speedyapply | 118748 | 374 |
-| vanshb03 | 468205 | 1904 |
-| workday | 240615 | 3029 |
+| ashby | 91214 | 274 |
+| greenhouse | 253678 | 923 |
+| lever | 53146 | 173 |
+| simplify | 405064 | 1258 |
+| smartrecruiters | 41631 | 221 |
+| speedyapply | 172173 | 367 |
+| vanshb03 | 765579 | 1923 |
+| workday | 430576 | 3099 |
 
 ## Head start over simplify (median hours, n ≥ 5)
 
-- ashby: +0.0 h (n=104)
-- greenhouse: +0.0 h (n=249)
-- lever: +0.0 h (n=32)
-- smartrecruiters: +2.3 h (n=17)
-- speedyapply: +0.0 h (n=322)
-- workday: +0.0 h (n=546)
+- ashby: +0.0 h (n=98)
+- greenhouse: +0.0 h (n=256)
+- lever: +0.0 h (n=30)
+- smartrecruiters: +0.5 h (n=18)
+- speedyapply: +0.0 h (n=305)
+- workday: +0.0 h (n=550)
 
 ## Disabled boards (195)
 
@@ -117,6 +117,7 @@ Runs this week: 172
 - workday:fis.wd5/searchjobs
 - workday:fmr.wd1/fidelitycareers
 - workday:fmr.wd1/targeted
+- workday:freseniusmedicalcare.wd3/fme
 - workday:gartner.wd5/ext
 - workday:geaerospace.wd5/ge_externalsite
 - workday:gehc.wd5/gehc_externalsite
@@ -150,7 +151,6 @@ Runs this week: 172
 - workday:medline.wd5/medline
 - workday:medtronic.wd1/medtroniccareers
 - workday:medtronic.wd1/redeploymentmedtroniccareers
-- workday:meijer.wd5/meijer
 - workday:mfs.wd1/mfs-careers
 - workday:michelinhr.wd3/michelin
 - workday:microchiphr.wd5/external
@@ -173,6 +173,7 @@ Runs this week: 172
 - workday:paloaltonetworks.wd5/panwexternalcareers
 - workday:pernodricard.wd3/pernod-ricard
 - workday:petronascanada.wd3/petronascanada
+- workday:philips.wd3/jobs-and-careers
 - workday:plastipak.wd1/plastipak
 - workday:polaris.wd5/polarisjobs
 - workday:premierinc.wd1/external_professional
@@ -180,7 +181,6 @@ Runs this week: 172
 - workday:relx.wd3/lexisnexislegal
 - workday:repsol.wd3/repsol
 - workday:roberthalf.wd1/protivitina
-- workday:roche.wd3/roche-ext
 - workday:rockwoolgroup.wd3/rockwool
 - workday:roguefitness.wd1/roguefitness_external_careers
 - workday:rsm.wd1/rsmcareers
@@ -192,13 +192,13 @@ Runs this week: 172
 - workday:sbdinc.wd1/stanley_black_decker_career_site
 - workday:simon.wd1/simon
 - workday:snapchat.wd1/snap
-- workday:snc.wd1/snc_external_career_site
 - workday:sonyglobal.wd1/sony_europe_careers
 - workday:sonyglobal.wd1/sonyglobalcareers
 - workday:southstatebank.wd5/external
 - workday:spe.wd1/sonypicturesentertainment
 - workday:spectrumhealth.wd5/corewellhealthcareers
-- workday:sunlife.wd3/campus
+- workday:sunlife.wd3/experienced
+- workday:sunlife.wd3/experienced-jobs
 - workday:swa.wd1/external
 - workday:taylor.wd1/external
 - workday:tcenergy.wd3/career_site_tc
@@ -212,15 +212,15 @@ Runs this week: 172
 - workday:truist.wd1/careers
 - workday:usaa.wd1/usaajobswd
 - workday:usbank.wd1/us_bank_careers
-- workday:visa.wd5/visa_talent_portal
+- workday:valeo.wd3/valeo_jobs
+- workday:vhr-epri.wd1/epricareers
 - workday:vsp.wd1/vspvisioncareers
-- workday:wawa.wd1/careers
 - workday:wellington.wd5/campus
 - workday:wellington.wd5/external
 - workday:wf.wd1/wellsfargojobs
 - workday:xcelenergy.wd1/external
 
-## Deep (consider pinning) boards (60)
+## Deep (consider pinning) boards (61)
 
 - workday:asml.wd3/asmlext1
 - workday:astrazeneca.wd3/careers
@@ -245,6 +245,7 @@ Runs this week: 172
 - workday:gehc.wd5/gehc_externalsite
 - workday:gevernova.wd5/only_confidential_executive_recruiting
 - workday:gevernova.wd5/vernova_externalsite
+- workday:gh.wd1/gh
 - workday:globalhr.wd5/private_posting_no_tmp
 - workday:globalhr.wd5/rec_rtx_ext_gateway
 - workday:hcsc.wd1/hcsc_external
